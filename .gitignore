@@ -1,0 +1,8 @@
+node_modules
+dist
+.tools
+.vercel
+.vercel-nestnust-backup
+.DS_Store
+*.log
+
